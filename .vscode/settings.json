@@ -1,0 +1,18 @@
+{
+    "python.defaultInterpreterPath": "./.venv/bin/python",
+    "python.pythonPath": "./.venv/bin/python",
+    "python.analysis.extraPaths": [
+        ".",
+        "./.venv/lib/python3.14/site-packages"
+    ],
+    "pyright.venvPath": ".",
+    "pyright.venv": ".venv",
+    "python.analysis.venvPath": ".",
+    "python.analysis.venv": ".venv",
+    "files.watcherExclude": {
+        "**/.venv/**": true
+    },
+    "search.exclude": {
+        "**/.venv": true
+    }
+}
